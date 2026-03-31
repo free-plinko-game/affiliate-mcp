@@ -1,0 +1,11 @@
+fastapi==0.115.6
+uvicorn==0.34.0
+httpx==0.28.1
+python-dotenv==1.0.1
+pydantic==2.10.4
+aiosqlite==0.20.0
+paramiko==3.5.1
+google-api-python-client==2.166.0
+google-auth==2.38.0
+beautifulsoup4==4.13.3
+openai==1.82.0

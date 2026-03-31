@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd:*)",
+      "Bash(pip install:*)",
+      "Bash(python -c \"from main import app; print\\(''App imports OK''\\)\")",
+      "Bash(curl -s -X POST http://localhost:8001/tools/seo/keyword-research -H \"Content-Type: application/json\" -d '{\"\"\"\"keyword\"\"\"\":\"\"\"\"best UK slots\"\"\"\",\"\"\"\"country\"\"\"\":\"\"\"\"GB\"\"\"\"}')",
+      "Bash(python -m json.tool)",
+      "Bash(curl -s -X POST http://localhost:8001/tools/seo/rank-check -H \"Content-Type: application/json\" -d '{\"\"\"\"domain\"\"\"\":\"\"\"\"site.com\"\"\"\",\"\"\"\"keyword\"\"\"\":\"\"\"\"best UK slots\"\"\"\"}')",
+      "Bash(curl -s -X POST http://localhost:8001/tools/analytics/traffic -H \"Content-Type: application/json\" -d '{\"\"\"\"site_id\"\"\"\":\"\"\"\"site123\"\"\"\",\"\"\"\"date_range\"\"\"\":\"\"\"\"last_30_days\"\"\"\"}')",
+      "Bash(curl -s -X POST http://localhost:8001/tools/cms/publish -H \"Content-Type: application/json\" -d '{\"\"\"\"site_id\"\"\"\":\"\"\"\"site.com\"\"\"\",\"\"\"\"title\"\"\"\":\"\"\"\"Test Post\"\"\"\",\"\"\"\"content\"\"\"\":\"\"\"\"Hello world\"\"\"\",\"\"\"\"slug\"\"\"\":\"\"\"\"test-post\"\"\"\",\"\"\"\"meta_description\"\"\"\":\"\"\"\"A test\"\"\"\"}')",
+      "Bash(curl -s -X POST http://localhost:8001/tools/ledger/log -H \"Content-Type: application/json\" -d '{\"\"\"\"pipeline_run_id\"\"\"\":\"\"\"\"run_001\"\"\"\",\"\"\"\"agent\"\"\"\":\"\"\"\"content_writer\"\"\"\",\"\"\"\"action\"\"\"\":\"\"\"\"published article\"\"\"\",\"\"\"\"input_summary\"\"\"\":\"\"\"\"Target KW: best UK slots\"\"\"\",\"\"\"\"output_summary\"\"\"\":\"\"\"\"2100 word review\"\"\"\",\"\"\"\"target_url\"\"\"\":\"\"\"\"https://site.com/best-uk-slots\"\"\"\",\"\"\"\"target_kw\"\"\"\":\"\"\"\"best UK slots\"\"\"\",\"\"\"\"status\"\"\"\":\"\"\"\"completed\"\"\"\"}')",
+      "Bash(curl -s \"http://localhost:8001/tools/ledger/recent?limit=5\")",
+      "Bash(pkill -f \"uvicorn\")",
+      "Bash(curl -s -X POST http://localhost:8001/tools/seo/keyword-research -H \"Content-Type: application/json\" -d '{\"\"\"\"keyword\"\"\"\":\"\"\"\"best uk casino\"\"\"\",\"\"\"\"country\"\"\"\":\"\"\"\"GB\"\"\"\"}')",
+      "Bash(curl -s -X POST http://localhost:8001/tools/seo/rank-check -H \"Content-Type: application/json\" -d '{\"\"\"\"domain\"\"\"\":\"\"\"\"site.com\"\"\"\",\"\"\"\"keyword\"\"\"\":\"\"\"\"best uk casino\"\"\"\"}')",
+      "Bash(curl -s -X POST http://localhost:8001/tools/analytics/traffic -H \"Content-Type: application/json\" -d '{\"\"\"\"site_id\"\"\"\":\"\"\"\"site_001\"\"\"\",\"\"\"\"date_range\"\"\"\":\"\"\"\"last_30_days\"\"\"\"}')",
+      "Bash(curl -s -X POST http://localhost:8001/tools/cms/publish -H \"Content-Type: application/json\" -d '{\"\"\"\"site_id\"\"\"\":\"\"\"\"site_001\"\"\"\",\"\"\"\"title\"\"\"\":\"\"\"\"Best UK Casinos\"\"\"\",\"\"\"\"content\"\"\"\":\"\"\"\"Test content\"\"\"\",\"\"\"\"slug\"\"\"\":\"\"\"\"best-uk-casinos\"\"\"\",\"\"\"\"meta_description\"\"\"\":\"\"\"\"Test meta\"\"\"\"}')",
+      "Bash(curl -s -X POST http://localhost:8001/tools/ledger/log -H \"Content-Type: application/json\" -d '{\"\"\"\"pipeline_run_id\"\"\"\":\"\"\"\"healthcheck_001\"\"\"\",\"\"\"\"agent\"\"\"\":\"\"\"\"test_agent\"\"\"\",\"\"\"\"action\"\"\"\":\"\"\"\"health check\"\"\"\",\"\"\"\"input_summary\"\"\"\":\"\"\"\"Testing all endpoints\"\"\"\",\"\"\"\"output_summary\"\"\"\":\"\"\"\"Verifying responses\"\"\"\",\"\"\"\"target_url\"\"\"\":\"\"\"\"https://site.com/test\"\"\"\",\"\"\"\"target_kw\"\"\"\":\"\"\"\"best uk casino\"\"\"\",\"\"\"\"status\"\"\"\":\"\"\"\"completed\"\"\"\"}')",
+      "Bash(python -m pytest tests/test_endpoints.py -v)",
+      "Bash(python -c \":*)",
+      "Bash(pkill -f uvicorn)",
+      "Bash(taskkill //F //IM python.exe)",
+      "Bash(curl:*)",
+      "Bash(ls:*)",
+      "Bash(python -c \"import json; d=json.load\\(open\\(''credentials/gsc.json''\\)\\); print\\(''type:'', d.get\\(''type''\\)\\); print\\(''email:'', d.get\\(''client_email''\\)\\)\")"
+    ]
+  }
+}
